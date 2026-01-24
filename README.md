@@ -4,7 +4,8 @@ A documentary film-maker, an author and director of numerous films and telecasts
 
 In my free time I write applications for computers and smartphones that make it easier to manage routine tasks. The main principle is simplicity and reliability.
 
-My site: [https://milovision.art/](https://milovision.art/)<br><br>
+My site: [milovision.art](https://milovision.art/)<br>
+My app-releases: [nmnomen](https://nmnomen.github.io/MyApp-Releases/)<br><br>
 
 
 [![Linkedin](img/linkedin_contact.png)](https://www.linkedin.com/in/nikolaymilovidov)&ensp;
@@ -13,4 +14,3 @@ My site: [https://milovision.art/](https://milovision.art/)<br><br>
 [![IMDb](img/imdb_contact.png)](https://www.imdb.com/name/nm12834185/)
 
 ![Visitors](https://visitor-badge.laobi.icu/badge?page_id=nmnomen.nmnomen&style=flat-square&color=blue)
-
