@@ -11,6 +11,8 @@ My app-releases: [nmnomen](https://nmnomen.github.io/MyApp-Releases/)<br><br>
 [![Linkedin](img/linkedin_contact.png)](https://www.linkedin.com/in/nikolaymilovidov)&ensp;
 [![Facebook](img/facebook_contact.png)](https://www.facebook.com/milovidov.n)&ensp;
 [![YouTube](img/youtube_contact.png)](https://www.youtube.com/channel/UCwmJOLFg7Iarb7tPza4wdvg)&ensp;
-[![IMDb](img/imdb_contact.png)](https://www.imdb.com/name/nm12834185/)
+[![IMDb](img/imdb_contact.png)](https://www.imdb.com/name/nm12834185/)&ensp;
+[![KinoPoisk](img/kinopoisk_contact.png)](www.kinopoisk.ru/name/6415473/)&ensp;
+[![GitHub](img/github_contact.png)](www.github.com/nmnomen)
 
 ![Visitors](https://visitor-badge.laobi.icu/badge?page_id=nmnomen.nmnomen&style=flat-square&color=blue)
